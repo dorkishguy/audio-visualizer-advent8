@@ -1,0 +1,23 @@
+body {
+    background-color: midnightblue;
+    align-items: center;
+}
+
+canvas {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 90vh;
+}
+
+input, audio {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 12px;
+}
+
+audio {
+    left: 100vh;
+}
